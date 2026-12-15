@@ -1,12 +1,14 @@
-# quick-data-cli
+# # quick-data-cli
 
-A zero-dependency Python command-line utility for fast, clean conversion between CSV and JSON files with UTF-8 support.
+A zero-dependency Python command-line utility for fast conversion, filtering, and validation between CSV and JSON files.
 
 ## Features
-- Convert `.csv` to formatted `.json` and vice versa
-- Zero third-party dependencies (uses Python standard library)
-- Handles UTF-8 and BOM-encoded CSV exports cleanly
-- Customizable JSON indentation
+- Convert `.csv` to `.json` and `.json` to `.csv` with full UTF-8/BOM support
+- Custom CSV delimiter support (`--delimiter`, e.g., `;` or `\t`)
+- Column selection and filtering (`--columns`)
+- Row limiting for quick sampling (`--limit`)
+- Structure validation mode without writing files (`--validate`)
+- Zero third-party dependencies (Python 3.8+ standard library)
 
 ## Usage
 
